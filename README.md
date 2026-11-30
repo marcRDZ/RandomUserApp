@@ -19,7 +19,9 @@ I gather here all the things I've been learning through my latest working experi
 - UI fully designed on [Jetpack Compose](https://developer.android.com/jetpack/compose)
 
 
-https://github.com/user-attachments/assets/e08b9bde-8791-4b84-98c5-694d89566e62
+
+https://github.com/user-attachments/assets/0cb780fc-15f0-44e0-9d3a-706c98e9e1f0
+
 
 
 > Written with [StackEdit](https://stackedit.io/).
