@@ -1,0 +1,14 @@
+core/presentation/src/main/java/es/marcrdz/presentation/handlers/MainEventHandler.kt
+  h_91b3b29e5e9622 16,30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5a94d4d0aabe25b333ab78e05f8a3ae2dae7c9f5",
+  "prompts": {},
+  "humans": {
+    "h_91b3b29e5e9622": {
+      "author": "marcRDZ <marcos.rdgz.dz@gmail.com>"
+    }
+  }
+}
