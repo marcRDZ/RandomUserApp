@@ -1,0 +1,33 @@
+datasource/build.gradle.kts
+  s_4d0ee6a3b51220::t_63379fc533799a 59-60
+datasource/src/main/java/es/marcrdz/datasource/client/EitherCallAdapterFactory.kt
+  s_4d0ee6a3b51220::t_f5d8cdd924e184 112
+datasource/src/main/java/es/marcrdz/datasource/mappers/DataMapper.kt
+  s_4d0ee6a3b51220::t_a1b00ffcddcfca 52
+datasource/src/main/java/es/marcrdz/datasource/sources/UsersCacheDataSource.kt
+  s_4d0ee6a3b51220::t_22a6598e2f0e99 21
+datasource/src/test/java/es/marcrdz/datasource/client/EitherCallAdapterFactoryTest.kt
+  s_4d0ee6a3b51220::t_4909e4584bec47 1-275
+datasource/src/test/java/es/marcrdz/datasource/mappers/DataMapperTest.kt
+  s_4d0ee6a3b51220::t_1c6e06a6529f6d 1-138
+datasource/src/test/java/es/marcrdz/datasource/sources/UsersCacheDataSourceTest.kt
+  s_4d0ee6a3b51220::t_c84e028408a89d 1-98
+datasource/src/test/java/es/marcrdz/datasource/sources/UsersRemoteDataSourceTest.kt
+  s_4d0ee6a3b51220::t_1819987debdfb4 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c4cccccac76b7d3775b3f1c2f1aabccdcd0d3a23",
+  "prompts": {},
+  "sessions": {
+    "s_4d0ee6a3b51220": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "e4b2d458-d196-438e-bdc0-85af2a1cd201",
+        "model": "unknown"
+      },
+      "human_author": "marcosrd-zh <marcosrd@ext.inditex.com>"
+    }
+  }
+}
