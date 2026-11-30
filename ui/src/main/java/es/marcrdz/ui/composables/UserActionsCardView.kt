@@ -55,7 +55,7 @@ fun UserActionsCardView(
             Icon(
                 imageVector = Icons.Rounded.Email,
                 tint = MaterialTheme.colorScheme.tertiary,
-                contentDescription = "Google Maps Button",
+                contentDescription = "Email Button",
                 modifier = Modifier
                     .height(48.dp)
                     .width(48.dp)
@@ -76,7 +76,7 @@ fun UserActionsCardView(
             Icon(
                 imageVector = Icons.Rounded.Phone,
                 tint = MaterialTheme.colorScheme.primary,
-                contentDescription = "Google Maps Button",
+                contentDescription = "Phone Button",
                 modifier = Modifier
                     .height(48.dp)
                     .width(48.dp)

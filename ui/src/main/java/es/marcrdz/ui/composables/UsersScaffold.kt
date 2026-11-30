@@ -17,8 +17,10 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarColors
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -27,7 +29,6 @@ import androidx.compose.ui.unit.dp
 import es.marcrdz.domain.models.Fail
 import es.marcrdz.presentation.models.BackgroundState
 import es.marcrdz.ui.R
-import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -39,20 +40,18 @@ fun UsersScaffold(
     content: @Composable (PaddingValues) -> Unit
 ) {
     val snackBarHostState: SnackbarHostState = remember { SnackbarHostState() }
-    val coroutineScope = rememberCoroutineScope()
+    val currentOnFailure by rememberUpdatedState(onFailure)
     val context = LocalContext.current
 
-    failState?.let { fail ->
-        coroutineScope.launch {
+    LaunchedEffect(failState) {
+        failState?.let { fail ->
             val state = snackBarHostState.showSnackbar(
                 message = context.getString(R.string.something_went_wrong),
                 actionLabel = context.getString(R.string.retry)
             )
 
-            state.takeIf {
-                it == SnackbarResult.ActionPerformed
-            }?.let {
-                onFailure(fail)
+            if (state == SnackbarResult.ActionPerformed) {
+                currentOnFailure(fail)
             }
         }
     }
