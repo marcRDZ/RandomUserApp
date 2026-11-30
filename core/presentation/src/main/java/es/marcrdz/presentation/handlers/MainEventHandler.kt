@@ -13,6 +13,7 @@ import es.marcrdz.presentation.models.ScreenState
 import es.marcrdz.presentation.models.UIState
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.onStart
 import javax.inject.Inject
 
 interface MainEventHandler : PresentationContract.EventFlowHandler<MainEvent, MainData>
@@ -26,20 +27,7 @@ class MainEventHandlerImpl @Inject constructor(
     override suspend fun handleEvent(event: MainEvent): Flow<UIState<MainData>> =
         when (event) {
 
-            MainEvent.RefreshOnSwipe -> flow {
-                emit(FailState(fail = null))
-                emit(BackgroundState.Loading)
-                clearItemsUc()
-                fetchItemsUc().let {
-                    emit(BackgroundState.Idle)
-                    emit(
-                        it.fold(
-                            ifLeft = { fail -> FailState(fail) },
-                            ifRight = { items -> ScreenState(MainData(items)) }
-                        )
-                    )
-                }
-            }
+            MainEvent.RefreshOnSwipe -> fetchUsers().onStart { clearItemsUc() }
 
             MainEvent.RetryOnError -> fetchUsers()
             is MainEvent.OnUserSelected -> flow {
