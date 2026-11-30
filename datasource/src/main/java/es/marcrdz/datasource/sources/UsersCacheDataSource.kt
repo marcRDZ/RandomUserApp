@@ -18,7 +18,7 @@ class UsersCacheDataSource @Inject constructor(): DataContract.UserDataSource.Ca
         usersCache?.right() ?: Fail.NoData.left()
 
     override suspend fun saveUsers(items: List<User>): Either<Fail, Boolean> {
-        usersCache = items
+        usersCache = items.takeIf { it.isNotEmpty() }
         return (!usersCache.isNullOrEmpty()).right()
     }
 

@@ -109,8 +109,7 @@ class EitherCall<R>(
             @Suppress("UNCHECKED_CAST")
             Either.Right(Unit) as Either<Fail, R>
         } else {
-            @Suppress("UNCHECKED_CAST")
-            Either.Left(UnknownError("Response body was null")) as Either<Fail, R>
+            Either.Left(Fail.Unknown)
         }
     }
 }

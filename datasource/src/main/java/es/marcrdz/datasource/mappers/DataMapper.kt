@@ -1,6 +1,5 @@
 package es.marcrdz.datasource.mappers
 
-import android.util.Log
 import es.marcrdz.datasource.models.CoordinatesDto
 import es.marcrdz.datasource.models.LocationDto
 import es.marcrdz.datasource.models.LoginDto
@@ -50,11 +49,10 @@ val pictureDtoMapper: (PictureDto?) -> Picture = {
 }
 
 fun MomentDto.getDate(): Date? {
-    val defaultDateFormatter = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSSZ", Locale.US)
+    val defaultDateFormatter = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSSX", Locale.US)
     return try {
         defaultDateFormatter.parse(date.orEmpty())
     } catch (e: ParseException) {
-        Log.e("MomentDtoDateParsing", e.message.toString())
         null
     }
 }
