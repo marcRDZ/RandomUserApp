@@ -1,25 +1,25 @@
 [versions]
-agp = "8.4.1"
-kotlin = "1.9.21"
-coreKtx = "1.13.1"
+agp = "8.13.2"
+kotlin = "2.1.0"
+coreKtx = "1.15.0"
 junit = "4.13.2"
-junitVersion = "1.1.5"
-espressoCore = "3.5.1"
-lifecycleRuntimeKtx = "2.8.0"
-activityCompose = "1.9.0"
-composeBom = "2024.05.00"
-jetbrainsKotlinJvm = "1.9.0"
-coroutines = "1.7.3"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.8.7"
+activityCompose = "1.10.1"
+composeBom = "2025.02.00"
+jetbrainsKotlinJvm = "2.1.0"
+coroutines = "1.10.1"
 okHttp = "4.12.0"
-retrofit = "2.9.0"
+retrofit = "2.11.0"
 arrow = "0.11.0"
-hilt = "2.51.1"
+hilt = "2.55"
 hiltNavigation = "1.2.0"
-ksp = "1.9.21-1.0.15"
-material3 = "1.3.0-beta02"
-coil = "2.6.0"
-mockk = "1.13.11"
-turbine = "1.1.0"
+ksp = "2.1.0-1.0.29"
+material3 = "1.3.1"
+coil = "2.7.0"
+mockk = "1.14.12"
+turbine = "1.2.1"
 
 [libraries]
 kotlin-std-lib = { group = "org.jetbrains.kotlin", name = "kotlin-stdlib-jdk8", version.ref = "kotlin" }
@@ -32,8 +32,6 @@ retrofit = { group = "com.squareup.retrofit2", name = "retrofit", version.ref = 
 retrofit-gson-converter = { group = "com.squareup.retrofit2", name = "converter-gson", version.ref = "retrofit" }
 
 arrow-core = { group = "io.arrow-kt", name = "arrow-core", version.ref = "arrow" }
-arrow-syntax = { group = "io.arrow-kt", name = "arrow-syntax", version.ref = "arrow" }
-arrow-meta = { group = "io.arrow-kt", name = "arrow-meta", version.ref = "arrow" }
 
 hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
 hilt-android-compiler = { group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "hilt" }
@@ -67,6 +65,7 @@ androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-co
 android-application = { id = "com.android.application", version.ref = "agp" }
 jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "jetbrainsKotlinJvm" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 hilt-gradle = { id = "com.google.dagger.hilt.android", version.ref = "hilt" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 android-library = { id = "com.android.library", version.ref = "agp" }

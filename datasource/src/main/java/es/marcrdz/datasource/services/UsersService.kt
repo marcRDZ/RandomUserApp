@@ -25,7 +25,7 @@ internal class UsersServiceImpl(config: ClientConfig) : UsersService by Retrofit
     .addCallAdapterFactory(EitherCallAdapterFactory())
     .client(
         OkHttpClient.Builder()
-            .apply { config.okHttpConfig }
+            .apply { config.okHttpConfig(this) }
             .addInterceptor(
                 HttpLoggingInterceptor().apply {
                     setLevel(HttpLoggingInterceptor.Level.BODY)
