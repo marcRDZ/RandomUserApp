@@ -1,0 +1,25 @@
+core/domain/src/test/kotlin/es/marcrdz/domain/usecases/ClearUsersUcTest.kt
+  s_4d0ee6a3b51220::t_73fdca0b948356 5,11,35-47
+core/domain/src/test/kotlin/es/marcrdz/domain/usecases/FetchUsersUcTest.kt
+  s_4d0ee6a3b51220::t_677cb2543efdaf 5,7-13,20,24,41-42,46-47,58,61-91
+core/presentation/src/test/kotlin/es/marcrdz/presentation/handlers/MainEventHandlerTest.kt
+  s_4d0ee6a3b51220::t_548fca31772beb 5,7-13,28,49-50,55,58-59,62,74,80,87-88,93,96-97,100,112,118,125,127,132,135-160,179,191-257
+core/data/src/test/kotlin/es/marcrdz/data/repositories/UsersRepositoryTest.kt
+  s_4d0ee6a3b51220::t_6dae51a6efc13f 6,8-15,25,46,48-49,53-56,63-82,84-85,89,93,111,121-123,125-133,136-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c4b5523cef517fe0a7d41bd9bb743fa95e959bc3",
+  "prompts": {},
+  "sessions": {
+    "s_4d0ee6a3b51220": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "e4b2d458-d196-438e-bdc0-85af2a1cd201",
+        "model": "unknown"
+      },
+      "human_author": "marcosrd-zh <marcosrd@ext.inditex.com>"
+    }
+  }
+}
